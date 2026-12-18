@@ -214,7 +214,9 @@ h2.section-title {
   content: ""; position: absolute; left: 8px; top: 14px; bottom: 14px; width: 2px;
   background: var(--purple-soft); border-radius: 2px;
 }
-.book-top { display: flex; justify-content: space-between; gap: 8px; padding-left: 6px; font-size: 9px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted-2); }
+.book-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding-left: 6px; font-size: 9px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted-2); }
+.book-brand { display: inline-flex; align-items: center; gap: 6px; }
+.book-brand img { width: 22px; height: 22px; border-radius: 6px; display: block; }
 .book-title { padding-left: 6px; }
 .book-title .big {
   font-family: var(--display); font-weight: 800; font-size: clamp(1.5rem, 3vw, 2rem);
