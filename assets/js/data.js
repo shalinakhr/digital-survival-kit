@@ -6,7 +6,7 @@ window.DSK = {
     { id: "harga", href: "harga.html", label: "Harga" }
   ],
 
-  price: "Rp29.000",
+  price: "Rp19.000",
   lynkUrl: "https://lynk.id/digadvance",
   lynkBundle: "https://lynk.id/digadvance/mmxwg44plqp9",
   modulePrice: "Rp19.000",
